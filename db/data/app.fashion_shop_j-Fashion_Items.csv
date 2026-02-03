@@ -1,0 +1,28 @@
+ID;ITEMNAME;BRAND;SIZE;MATERIAL;PRICE;CURRENCY_CODE;ISAVAILABLE;fashion_type_id
+fcfbfc0d-f0b6-48a2-91f5-1f7964bfaed9;Casual Shirts;Tommy Hilfiger;M;Viscose;47;USD;X;235aa0e5-c012-46aa-b24f-c0a66b0d3402
+f9ad7ebd-2635-4390-ac32-7efb27b7a5b6;Jackets;Mackintosh;L;Polyeth;695;USD;X;235aa0e5-c012-46aa-b24f-c0a66b0d3402
+4e7f507a-8f81-4cf4-a42e-b4c20bd9a906;Jeans;Levi;34;Cotton;70;USD;X;38368525-d24b-4829-8085-14576cb4d9c0
+cc6481d9-2f8c-48a6-942a-a2c60f1c6f37;Formal Trousers;Park Avenue;32;Polyester;75;USD;X;38368525-d24b-4829-8085-14576cb4d9c0
+a3e6ed6f-6e5b-4d03-8965-d3a224b8346d;Track Pants;Adidas;34;Polyester;50;USD;X;38368525-d24b-4829-8085-14576cb4d9c0
+1cada042-7fbe-465b-b706-0f4b794233a7;Sports Shoes;Nike;9 UK;Rubber;90;USD;X;36c88558-8657-4f81-8291-a50565036e48
+db13e9d0-63e2-4b1d-af2b-a0f5f87dc8f5;Sandals;Woodland;8 UK;Leather;40;USD;X;36c88558-8657-4f81-8291-a50565036e48
+8aae1871-46d0-4afb-9dde-e68ba6576af4;Sneakers;Puma;10 UK;Mesh;60;USD;X;36c88558-8657-4f81-8291-a50565036e48
+70599001-6247-46a0-8483-d6934fdf4c58;Tops;Chanel;S;Cotton;600;USD;X;42c400c7-0321-43ef-bc4e-2b9f7dee4362
+bda3900d-c7a1-4d75-9874-7a6c78aaaaed;Dress;Dior;M;Linen;500;USD;X;42c400c7-0321-43ef-bc4e-2b9f7dee4362
+f842888a-b599-4f63-88ae-2171f053f4e5;Jumpsuit;Calvin Klein;L;Polyester;90;USD;X;42c400c7-0321-43ef-bc4e-2b9f7dee4362
+d1735b27-5a48-4b13-b509-1461c02bec1a;Saree;Fabindia;Free;Silk;100;USD;X;d4534214-e6d7-4c1f-995d-f4368e4d92d7
+9bf245de-b9ea-498a-9959-7f8e7e088c06;Kurti;Libas;M;Cotton;75;USD;X;d4534214-e6d7-4c1f-995d-f4368e4d92d7
+423bb5c6-402e-4bd1-9262-863d0a881d39;Lehanga Choli;Biba;S;Georgette;120;USD;X;d4534214-e6d7-4c1f-995d-f4368e4d92d7
+a2f34de4-d92c-4c07-a6d5-363cb53649b1;Heels;Aldo;6 UK;Synthetic;300;USD;X;6d8ad145-497d-4b83-a57e-a40c52d18b3e
+99821dea-1384-4218-8156-b38ddb98f4d3;Flats;Birkenstock;5 UK;Leather;250;USD;X;6d8ad145-497d-4b83-a57e-a40c52d18b3e
+21bc2d38-f7bd-4239-9d67-552b75fc9d6f;Sneakers;Reebok;7 UK;Mesh;160;USD;X;6d8ad145-497d-4b83-a57e-a40c52d18b3e
+89337939-19ae-42cd-a433-abc4f2434acf;T-Shirt;Polo;4-5 Y;Cotton;90;USD;X;e8a10f4d-f9e5-489e-b06b-dca2824a1fca
+bfd4177e-e72f-4e45-a80a-2dd46b3378ae;Shirt;Koton;3-4 Y;Viscose;80;USD;X;e8a10f4d-f9e5-489e-b06b-dca2824a1fca
+c9e4ef71-f3a6-41c7-a868-8145f6a81520;Jeans;H&M;5-6 Y;Cotton;75;USD;X;e8a10f4d-f9e5-489e-b06b-dca2824a1fca
+827c3da7-25e8-4801-b9c7-d31984063ed9;Dress;Lacoste;4-5 Y;Cotton;60;USD;X;c308677b-4942-4ee1-a1d4-e91f2b4ad8ff
+77d10094-030b-4166-aaca-459282ec5e18;Top;Koton;5-6 Y;Polyester;50;USD;X;c308677b-4942-4ee1-a1d4-e91f2b4ad8ff
+74e7a1de-d1c6-4907-ac3a-a1b469769b51;Jeans;Levis;3-4 Y;Cotton;40;USD;X;c308677b-4942-4ee1-a1d4-e91f2b4ad8ff
+c6cb10e6-0e9e-4892-8d19-8bf3ab2d272c;Casual Shoes;Nike;8-9 Y;Mesh;60;USD;X;454b2820-888b-4969-8799-142ec1ccdfa3
+e7e9aa8b-7c00-418d-a9c6-2ca7d5ed9820;Flipflops;Crocs;7-8 Y;Croslite;50;USD;X;454b2820-888b-4969-8799-142ec1ccdfa3
+391564de-7fbd-4a48-8d53-39b98586da01;Sandals;Birkenstock;6-7 Y;Synthetic;40;USD;X;454b2820-888b-4969-8799-142ec1ccdfa3
+8666d52a-6b2d-4f12-882a-fce10f33c026;T-Shirts;GAP;S;Cotton;39;USD;;235aa0e5-c012-46aa-b24f-c0a66b0d3402
